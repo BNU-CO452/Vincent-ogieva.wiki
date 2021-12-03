@@ -139,8 +139,8 @@ Test No	Proposed Test	Data Entered	Expected Result	Actual Result	Comments
 11	Re-stock Products	"re-stock", quantity = 1	List of products re-stocked		
 The student must provide a link to a text file recording (or recordings) of this testing from a terminal window
 
-Tests 1 to 6.txt 
-Tests 7 to 11.txt
+Tests 1 to 6.txt        https://github.com/BNU-CO452/Vincent-ogieva/blob/master/app214-stock/program%20stock.png
+Tests 7 to 11.txt          
 
 Evaluation (10 Marks)
 Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon
