@@ -1,13 +1,6 @@
 Description (10 Marks)
 This game we will be doing will be an adventure game where there will be eight different locations. The players will be able to attack monsters and pick up health and powerups from the ground to support themselves. The two attributes the players will have to help them in the game will be when they pick up powerups from the ground it will increase their health and energy level bar and each time they kill a monster their score will increase. An increased set of recognised commands would include dropping the item and crawling in the cave. In order to win the game all the monsters must be destroyed in each location from 1 to 8 stages and in order to lose all the players health bar must drop from 100 to 0.
 
-This game is based on the classic console based game Colossal Cave Adventure by Will Crowther (1975) see
-
-Colossal Cave Adventure Short Play
-Colossal Cave Adventure Play Through
-Colossal Cave Adventure Clone GitHub Repo
-GitHub Repository
-Play the Game
 User Requirements (10 Marks)
 The student should replace the general user requirements below with a full set of specific user requirements of their chosen game
 
